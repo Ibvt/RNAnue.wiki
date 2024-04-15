@@ -4,5 +4,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 
 | Parameter | Default | Description |
 | --------- | ------- | ----------- |
-| General | | |
+| readtype | | Read type which can be either single-end (=SE) or paired-end (=PE) |
 
