@@ -14,3 +14,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 | minlen | 15 | Minimum length of the read to consider for the analysis |
 | splicing | 0 | Whether (=1) or not (=0) splicing events are considered in the detection of split reads | 
 | preproc | 0 | Whether (=1) or not (=0) pre-processing should be performed |
+| modetrm | 1 | Mode of the read trimming. Only at 5’-end (=0), 3’-end (=1), or both (=2) |
+| adpt5 | - | Sequence(s) preceding the 5’-end (N for arbitrary bp) in FASTA format |
