@@ -16,3 +16,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 | preproc | 0 | Whether (=1) or not (=0) pre-processing should be performed |
 | modetrm | 1 | Mode of the read trimming. Only at 5’-end (=0), 3’-end (=1), or both (=2) |
 | adpt5 | - | Sequence(s) preceding the 5’-end (N for arbitrary bp) in FASTA format |
+| adpt3 | - | Sequence(s) preceding the 3’-end (N for arbitrary bp) in FASTA format |
+| wtrim | - | Whether (=1) or not (=0) to include window trimming in the pre-processing procedure |
