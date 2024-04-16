@@ -13,3 +13,4 @@ RNAnue can be configured, both, with a configuration file or through the command
 | mapquality | 20 | Lower limit of the average quality of the alignment |
 | minlen | 15 | Minimum length of the read to consider for the analysis |
 | splicing | 0 | Whether (=1) or not (=0) splicing events are considered in the detection of split reads | 
+| preproc | 0 | Whether (=1) or not (=0) pre-processing should be performed |
