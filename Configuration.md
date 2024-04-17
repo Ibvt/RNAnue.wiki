@@ -19,3 +19,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 | adpt3 | - | Sequence(s) preceding the 3’-end (N for arbitrary bp) in FASTA format |
 | wtrim | - | Whether (=1) or not (=0) to include window trimming in the pre-processing procedure |
 | mmrate | 0.1 | Allowed mismatch rate in adapter trimming |
+| wsize | 3 | Window size if window trimming (see wtrim) is enabled |
+| minovlps | 5 | Minimum overlaps that are required when merging the paired-end reads |
