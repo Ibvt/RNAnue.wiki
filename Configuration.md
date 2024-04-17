@@ -39,3 +39,11 @@ RNAnue can be configured, both, with a configuration file or through the command
 
 | Parameter | Default | Description |
 | --------- | ------- | ----------- |
+| sitelenratio | 0.0 | Minimum proportion of the complementarity that covers the read |
+| cmplmin | 0.0 | Minimum complementarity |
+| nrgmax | 0.0 | Maximum hybridization energy |
+
+### Clustering
+
+
+
