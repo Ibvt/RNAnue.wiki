@@ -18,3 +18,4 @@ RNAnue can be configured, both, with a configuration file or through the command
 | adpt5 | - | Sequence(s) preceding the 5’-end (N for arbitrary bp) in FASTA format |
 | adpt3 | - | Sequence(s) preceding the 3’-end (N for arbitrary bp) in FASTA format |
 | wtrim | - | Whether (=1) or not (=0) to include window trimming in the pre-processing procedure |
+| mmrate | 0.1 | Allowed mismatch rate in adapter trimming |
