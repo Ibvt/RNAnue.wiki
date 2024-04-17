@@ -43,7 +43,26 @@ RNAnue can be configured, both, with a configuration file or through the command
 | cmplmin | 0.0 | Minimum complementarity |
 | nrgmax | 0.0 | Maximum hybridization energy |
 
-### Clustering
+## Clustering
+
+| Parameter | Default | Description |
+| --------- | ------- | ----------- |
+| clust | 1 | Omit (=0) or include (=1) the clustering procedure |
+| clustdist | 0 | Minimum distance between the clusters |
+
+## Output
+
+| Parameter | Default | Description |
+| --------- | ------- | ----------- |
+| stats | 1 | Produces a statistics file |
+| outcnt | 0 | Produces a count table in the output |
+| outjgf | 0 | Produces a JSON graph file of the output |
+
+
+
+
+
+
 
 
 
