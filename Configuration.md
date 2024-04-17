@@ -33,3 +33,9 @@ RNAnue can be configured, both, with a configuration file or through the command
 | minfragsco | 15 | Minimum score of a spliced fragment |
 | minfraglen | 15 | Minimum length of spliced fragment | 
 | minsplicecov | 80 | Minimum coverage of spliced transcripts |
+| exclclipping | 0 | Whether (=0) or not (=1) to exclude soft clipping in result |
+
+## Split Read Calling
+
+| Parameter | Default | Description |
+| --------- | ------- | ----------- |
