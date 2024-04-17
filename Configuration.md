@@ -29,4 +29,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 | wsize | 3 | Window size if window trimming (see wtrim) is enabled |
 | minovlps | 5 | Minimum overlaps that are required when merging the paired-end reads |
 | dbref | - | Absolute path to FASTA file of the reference |
-| accuracy | 90 | 
+| accuracy | 90 | Minimum percentage of matches per read in read alignment | 
+| minfragsco | 15 | Minimum score of a spliced fragment |
