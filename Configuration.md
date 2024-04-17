@@ -31,3 +31,5 @@ RNAnue can be configured, both, with a configuration file or through the command
 | dbref | - | Absolute path to FASTA file of the reference |
 | accuracy | 90 | Minimum percentage of matches per read in read alignment | 
 | minfragsco | 15 | Minimum score of a spliced fragment |
+| minfraglen | 15 | Minimum length of spliced fragment | 
+| minsplicecov | 80 | Minimum coverage of spliced transcripts |
